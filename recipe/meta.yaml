@@ -3,7 +3,7 @@
 
 package:
   name: r-makefiler
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d4319083881abfc190ada3d998a76711ec429fa970f4231b12bbdecc7b5a2628
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
